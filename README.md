@@ -1,6 +1,6 @@
 # descubrimiento-ux-planta-es
 
-Plantillas en español de **descubrimiento UX para plantas y procesos productivos**: cómo entrevistar a operarios, mapear el proceso actual y futuro, y entender a las partes interesadas antes de proponer una solución.
+Plantillas de **descubrimiento UX para plantas y procesos productivos**: cómo entrevistar a operarios, mapear el proceso actual y futuro, y entender a las partes interesadas antes de proponer una solución.
 
 Por [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Product Management · Agile · Data · UX · Manufacturing & Tech.
 
@@ -20,8 +20,8 @@ flowchart LR
 ```
 
 ## Relacionados
-- [prd-manufactura-es](https://github.com/OyarvideConsueloScript/prd-manufactura-es): para convertir los hallazgos en un PRD.
-- [checklists-producto-es](https://github.com/OyarvideConsueloScript/checklists-producto-es): checklists de entregables.
+- [prd.manufactura.es](https://github.com/OyarvideConsueloScript/prd.manufactura.es): para convertir los hallazgos en un PRD.
+- [checklist.entregables.pm.es](https://github.com/OyarvideConsueloScript/checklist.entregables.pm.es): checklists de entregables.
 
 ## Contribuir
 Correcciones y casos nuevos son bienvenidos: abrí un *issue* o un *pull request*. Si compartís un caso real, anonimizá empresa, personas y datos sensibles.
