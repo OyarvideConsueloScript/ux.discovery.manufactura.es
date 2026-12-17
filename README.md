@@ -1,6 +1,6 @@
-# descubrimiento-ux-planta-es
+# ux.discovery.manufactura.es
 
-Plantillas de **descubrimiento UX para plantas y procesos productivos**: cómo entrevistar a operarios, mapear el proceso actual y futuro, y entender a las partes interesadas antes de proponer una solución.
+Plantillas de **descubrimiento UX para plantas de producción y procesos productivos**: cómo entrevistar a operarios, mapear el proceso actual y futuro, y entender a las partes interesadas antes de proponer una solución.
 
 Por [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Product Management · Agile · Data · UX · Manufacturing & Tech.
 
